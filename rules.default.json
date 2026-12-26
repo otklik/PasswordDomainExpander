@@ -1,0 +1,13 @@
+{
+  "version": 1,
+  "rules": [
+    {
+      "name": "Example",
+      "enabled": false,
+      "domains": [
+        "https://example.org",
+        "https://login.example.org"
+      ]
+    }
+  ]
+}

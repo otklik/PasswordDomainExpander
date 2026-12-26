@@ -1,0 +1,29 @@
+# Strict LF normalization across text files; CRLF only for Windows batch wrappers.
+* text=auto eol=lf
+*.bat text eol=crlf
+*.cmd text eol=crlf
+*.ps1 text eol=lf
+*.py text eol=lf
+*.md text eol=lf
+*.json text eol=lf
+*.yml text eol=lf
+*.yaml text eol=lf
+*.toml text eol=lf
+*.txt text eol=lf
+
+# Binary assets and documents
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.ico binary
+*.ttf binary
+*.ogg binary
+*.wav binary
+*.zip binary
+*.pdf binary
+*.docx binary
+*.xlsx binary
+*.enc binary
+
+# Preserve whitespace in redistributed license text.
+THIRD-PARTY-NOTICES.txt whitespace=-blank-at-eol,-blank-at-eof

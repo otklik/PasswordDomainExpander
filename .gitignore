@@ -1,0 +1,34 @@
+# Локальные CSV и выгрузки (НИКОГДА не коммитить!)
+*.csv
+domains*.txt
+*_export*.txt
+rules.local.json
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# IDE / OS
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini
+
+# Private exports and local build artifacts
+*.[cC][sS][vV]
+*.tsv
+*.log
+*.zip
+*.bak
+*.tmp
+.env*
+*.pem
+*.key
+*.pfx
+dist/
+
+*.exe
+*.spec
+build/
